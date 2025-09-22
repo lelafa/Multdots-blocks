@@ -1,0 +1,37 @@
+{
+"$schema": "https://schemas.wp.org/trunk/block.json",
+"apiVersion": 3,
+"name": "create-block/multidots-testimonials",
+"version": "0.1.0",
+"title": "Multidots Testimonials",
+"category": "widgets",
+"icon": "admin-comments",
+"description": "A custom Gutenberg block to display testimonials.",
+"keywords": [
+"testimonial",
+"review",
+"multidots",
+"feedback"
+],
+"example": {},
+"supports": {
+"html": false
+},
+"attributes": {
+"name": {
+"type": "string",
+"default": ""
+},
+"imageURL": {
+"type": "string",
+"default": ""
+},
+"testimonial": {
+"type": "string",
+"default": ""
+}
+},
+"textdomain": "multidots-testimonials",
+"editorScript": "file:./index.js",
+"style": "file:../style-multidots-testimonials.css"
+}

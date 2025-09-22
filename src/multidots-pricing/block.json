@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "create-block/multidots-pricing",
+	"version": "0.1.0",
+	"title": "Multidots Pricing Table",
+	"category": "widgets",
+	"icon": "editor-table",
+	"description": "A custom Gutenberg block to insert a pricing table.",
+	"keywords": [
+		"multidots",
+		"pricing",
+		"table",
+		"comparison"
+	],
+	"example": {},
+	"supports": {
+		"html": true,
+		"shadow": true,
+		"align": true,
+		"color": {},
+		"spacing": {
+		"margin": true,
+		"padding": true
+		},
+		"__experimentalBorder": {
+		"color": true,
+		"radius": true,
+		"style": true,
+		"width": true
+		}
+	},
+	"attributes": {},
+	"textdomain": "multidots-pricing",
+	"editorScript": "file:./index.js",
+	"style": "file:../style-multidots-pricing.css"
+}

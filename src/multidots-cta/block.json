@@ -1,0 +1,55 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "create-block/multidots-cta",
+	"version": "0.1.0",
+	"title": "Multidots Cta",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "Example block scaffolded with Create Block tool.",
+	"example": {},
+	"supports": {
+		"html": true,
+		"shadow": true,
+        "color": {},
+		"reusable": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"align": true,
+		"alignWide": true,
+		"ariaLabel": true
+	},
+	"attributes": {
+	"style": {
+		"type": "object",
+		"default": {
+		"color": {
+			"text": "#1f1f1f",
+			"background": "#ffeda3"
+		},
+		"spacing": {
+			"padding": {
+			"top": "20px",
+			"right": "20px",
+			"bottom": "20px",
+			"left": "20px"
+			}
+		}
+		}
+	}
+	},
+	"parent": [
+		"core/post-content"
+	],
+	"keywords": [
+		"cta",
+		"multidots",
+		"call to action",
+		"marketing"
+	],
+	"textdomain": "multidots-cta",
+	"editorScript": "file:./index.js",
+	"style": "file:../style-multidots-cta.css"
+}
